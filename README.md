@@ -11,7 +11,7 @@ The project highlights the advantages and limitations of pixel/ object-based ima
 Kiruna, Sweden.
 
 ## Data Sources
-Aerial imagery provided for educational purposes through the Swedish GET Tool (https://maps.slu.se/get/) and Umea University (Sweden).
+Land cover classification derived from aerial imagery (Ortofoto) © Lantmäteriet, accessed for educational purposes via the Geodata Extraction Tool (GET) at Umeå University.
 
 Derived classification maps and analytical outputs presented in this repository were created by the author.
 
