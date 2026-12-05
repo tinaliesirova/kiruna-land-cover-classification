@@ -7,6 +7,8 @@ Two supervised Support Vector Machine (SVM) classification models were developed
 
 The project highlights the advantages and limitations of pixel/ object-based image analysis for land cover mapping in complex environments.
 
+The author carried out all data collection, processing and reporting independently.
+
 ## Study Area
 Kiruna, Sweden.
 
